@@ -1,0 +1,10 @@
+{
+  "name": "durable-product-playbook",
+  "description": "How one person plus an AI coding partner grows an idea into a product that stays coherent, honest, and maintainable across hundreds of sessions: a living project manual, memory of hard-won truths, a Definition of Done with drift guards, honest product discipline (define and hold boundaries, quality over volume, earn claims with evidence), execution patterns, and design-system consistency. Bundles a SKILL.md plus three copy-paste reference templates (project manual, Definition of Done + drift guards, deploy runbook).",
+  "version": "1.0.0",
+  "author": {
+    "name": "wuzefang"
+  },
+  "homepage": "https://github.com/wuzefang/claude-skills",
+  "license": "MIT"
+}
