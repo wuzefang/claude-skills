@@ -1,10 +1,3 @@
-# wuzefang's Claude Skills
-
-A small marketplace of shareable [Claude Code](https://claude.com/claude-code) skills.
-一个可分享的 Claude Code 技能（skill）小市场。
-
-Currently it ships one skill:
-
 ## ✦ durable-product-playbook
 
 **EN** — How one person (or a small team) plus an AI coding partner can grow an idea into a product
