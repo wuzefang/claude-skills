@@ -1,7 +1,7 @@
 {
   "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
   "name": "wuzefang-claude-skills",
-  "description": "Shareable Claude Code skills by wuzefang. Currently: durable-product-playbook — the methodology for building and maintaining a real product over many sessions with an AI coding partner.",
+  "description": "Shareable Claude Code skills hosted by wuzefang. Includes durable-product-playbook for durable product practice and xquik-product-signal-research for source-checked public X research workflows.",
   "owner": {
     "name": "wuzefang",
     "url": "https://github.com/wuzefang"
@@ -16,6 +16,17 @@
       },
       "category": "workflow",
       "homepage": "https://github.com/wuzefang/claude-skills"
+    },
+    {
+      "name": "xquik-product-signal-research",
+      "source": "./plugins/xquik-product-signal-research",
+      "description": "Disciplined, source-checked public X research with Xquik for product, audience, competitor, and campaign decisions. Keeps usage read-only by default, grounded in public docs and OpenAPI, and clear about unsupported requests.",
+      "author": {
+        "name": "Burak Karabulut",
+        "url": "https://github.com/kriptoburak"
+      },
+      "category": "workflow",
+      "homepage": "https://github.com/Xquik-dev/x-twitter-scraper"
     }
   ]
 }

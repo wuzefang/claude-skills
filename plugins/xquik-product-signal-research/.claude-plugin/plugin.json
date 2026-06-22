@@ -1,0 +1,11 @@
+{
+  "name": "xquik-product-signal-research",
+  "description": "A workflow for source-checked, read-only public X signal research with Xquik: define the decision, choose REST, SDK, MCP, or webhook surfaces from public docs, validate claims against OpenAPI, and avoid private data or unsupported actions.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Burak Karabulut",
+    "url": "https://github.com/kriptoburak"
+  },
+  "homepage": "https://github.com/Xquik-dev/x-twitter-scraper",
+  "license": "MIT"
+}
